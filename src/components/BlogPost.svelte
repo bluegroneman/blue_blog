@@ -170,14 +170,14 @@
   }
 
   :global(.prose-content a) {
-    color: #a3e635;
+    color: #6ab0af;
     text-decoration: underline;
     text-underline-offset: 4px;
     transition: color 0.15s ease;
   }
 
   :global(.prose-content a:hover) {
-    color: #d9f99d;
+    color: #ffefd2;
   }
 
   :global(.prose-content ul),
@@ -201,15 +201,51 @@
   }
 
   :global(.prose-content li::marker) {
-    color: #a3e635;
+    color: #6ab0af;
   }
 
   :global(.prose-content blockquote) {
-    border-left: 3px solid #a3e635;
+    border-left: 3px solid #6ab0af;
     padding-left: 1.25rem;
     margin: 1.5rem 0;
     color: #94a3b8;
     font-style: italic;
+  }
+
+  :global(.prose-content .pull-quote) {
+    margin: 2.5rem 0;
+    border-left: 3px solid #6ab0af;
+    padding: 0.5rem 0 0.5rem 1.5rem;
+    color: #ffefd2;
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    font-size: clamp(1.35rem, 3vw, 1.75rem);
+    line-height: 1.4;
+  }
+
+  :global(.prose-content .poem) {
+    margin: 3rem 0 0;
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+    border: 1px solid rgba(106, 176, 175, 0.3);
+    border-radius: 1rem;
+    background: #10191e;
+  }
+
+  :global(.prose-content .poem figcaption) {
+    color: #f5a89a;
+    font-size: 0.85rem;
+    line-height: 1.6;
+  }
+
+  :global(.prose-content .poem blockquote) {
+    margin: 1.5rem 0 0;
+    border: 0;
+    padding: 0;
+    color: #fff2a5;
+    font-style: normal;
+  }
+
+  :global(.prose-content .poem blockquote p:last-child) {
+    margin-bottom: 0;
   }
 
   :global(.prose-content hr) {

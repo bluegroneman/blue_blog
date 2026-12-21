@@ -199,7 +199,7 @@
         <div id="top" class="grid gap-12 py-16 sm:py-20 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:gap-20 lg:py-24">
           <div>
             <p class="mb-6 inline-flex items-center gap-2 rounded-full border border-lime-300/20 bg-lime-300/[0.07] px-3 py-1.5 font-mono text-[0.68rem] uppercase tracking-[0.16em] text-lime-200">
-              <span class="size-1.5 rounded-full bg-lime-300 shadow-[0_0_12px_2px_rgba(190,242,100,0.55)]"></span>
+              <span class="size-1.5 rounded-full bg-lime-300 shadow-[0_0_12px_2px_rgba(106,176,175,0.55)]"></span>
               Automation · Data · Systems
             </p>
             <h1 class="max-w-3xl font-heading text-5xl font-semibold leading-[1.04] tracking-[-0.055em] text-white sm:text-6xl lg:text-7xl">
@@ -209,7 +209,7 @@
               I’ve spent over eight years helping people solve tech problems, untangle systems, and automate the boring stuff. I’m happiest working alongside a good team.
             </p>
             <div class="mt-8 flex flex-wrap items-center gap-4">
-              <a href="mailto:{email}" class="group inline-flex items-center gap-2 rounded-full bg-lime-300 px-5 py-3 text-sm font-semibold text-[#0a1115] transition hover:bg-lime-200">
+              <a href="/#contact" class="group inline-flex items-center gap-2 rounded-full bg-lime-300 px-5 py-3 text-sm font-semibold text-[#0a1115] transition hover:bg-lime-200">
                 Let’s chat
                 <svg class="size-4 transition-transform group-hover:translate-x-1" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.167 10h11.666M10 4.167 15.833 10 10 15.833" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></svg>
               </a>
