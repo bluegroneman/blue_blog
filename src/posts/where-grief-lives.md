@@ -6,7 +6,7 @@ tags: ["Writing", "Prose", "Reflection"]
 ---
 This being human is a gift that takes a lifetime to appreciate, and often only comes full circle at the end. What happens to us after death is the great shared mystery, the beauty of this is that it can provide the reason to keep moving. Every fleeting moment is precious and deserves to be honored.
 
-I try not to fixate on where I *should be*, but rather focus on who I can become with what I have available today. There is seldom value in wallowing in experiences. We can learn from what came before, but morbid reflection steals valuable time from the ever fleeting present moment.
+I try not to fixate on where I *should be*, but rather focus on who I can become with what I have available today. There is seldom value from wallowing in past experiences. We can learn from what came before, but morbid reflection steals valuable time from the ever fleeting present moment.
 
 Along our journey, existential crisis, grief, and other forms of suffering will find us—all of which exist only between the ears. Still, grief still demands a body. Where does Grief live that can be seen? It manifests in our body through tears, forgetting how to breath, or in a tremor from deep inside. This manifestation may be a spirit from the future of which may deliver us an answer in due time.
 
