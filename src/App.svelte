@@ -409,7 +409,7 @@
       <p class="text-slate-500">Good systems should give people more room to do great work.</p>
       <div class="flex items-center gap-6">
         <a class="text-slate-400 hover:text-white" href="#blog" onclick={(e) => { e.preventDefault(); navigateTo('blog'); }}>Blog</a>
-        <a class="group inline-flex items-center gap-2 font-medium text-lime-300 transition hover:text-lime-200" href="mailto:{email}">Say hello <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">↗</span></a>
+        <a class="group inline-flex items-center gap-2 font-medium text-lime-300 transition hover:text-lime-200" href="/#contact">Say hello <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">↗</span></a>
       </div>
     </div>
   </footer>
