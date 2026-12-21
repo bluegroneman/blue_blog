@@ -25,7 +25,7 @@
 
   {#if !post}
     <div class="rounded-2xl border border-dashed border-white/10 p-12 text-center">
-      <h2 class="font-heading text-2xl font-semibold text-white">Article not found</h2>
+      <h1 class="font-heading text-2xl font-semibold text-white">Article not found</h1>
       <p class="mt-2 text-sm text-slate-400">The requested article could not be located.</p>
       <a
         href="#blog"
@@ -105,7 +105,7 @@
           href="#top"
           onclick={(e) => {
             e.preventDefault();
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+            window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
           }}
           class="font-mono text-xs text-slate-400 hover:text-white"
         >
@@ -127,10 +127,6 @@
     margin-top: 0;
   }
 
-  /* Hide redundant first h1 if it repeats the post title */
-  :global(.prose-content > h1:first-child) {
-    display: none;
-  }
 
   :global(.prose-content h1),
   :global(.prose-content h2),

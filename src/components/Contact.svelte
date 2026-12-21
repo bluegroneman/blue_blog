@@ -42,15 +42,15 @@
   <form class="mt-8 space-y-5 rounded-2xl border border-white/[0.08] bg-[#10191e] p-6 sm:p-8" onsubmit={submitContact}>
     <div>
       <label for="contact-name" class="mb-2 block text-sm font-medium text-slate-200">Name</label>
-      <input id="contact-name" name="name" autocomplete="name" maxlength="200" required bind:value={name} class="w-full rounded-xl border border-white/10 bg-[#0a1115] px-4 py-3 text-sm text-white focus:border-lime-300 focus:outline-none" />
+      <input id="contact-name" name="name" autocomplete="name" maxlength="200" required bind:value={name} class="w-full rounded-xl border border-white/10 bg-[#0a1115] px-4 py-3 text-sm text-white focus:border-lime-300" />
     </div>
     <div>
       <label for="contact-email" class="mb-2 block text-sm font-medium text-slate-200">Email</label>
-      <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required bind:value={replyEmail} class="w-full rounded-xl border border-white/10 bg-[#0a1115] px-4 py-3 text-sm text-white focus:border-lime-300 focus:outline-none" />
+      <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required bind:value={replyEmail} class="w-full rounded-xl border border-white/10 bg-[#0a1115] px-4 py-3 text-sm text-white focus:border-lime-300" />
     </div>
     <div>
       <label for="contact-message" class="mb-2 block text-sm font-medium text-slate-200">Message</label>
-      <textarea id="contact-message" name="message" rows="6" maxlength="10000" required bind:value={message} class="w-full rounded-xl border border-white/10 bg-[#0a1115] px-4 py-3 text-sm text-white focus:border-lime-300 focus:outline-none"></textarea>
+      <textarea id="contact-message" name="message" rows="6" maxlength="10000" required bind:value={message} class="w-full rounded-xl border border-white/10 bg-[#0a1115] px-4 py-3 text-sm text-white focus:border-lime-300"></textarea>
     </div>
     <button type="submit" disabled={sending} class="rounded-full bg-lime-300 px-5 py-3 text-sm font-semibold text-[#0a1115] transition hover:bg-lime-200 disabled:opacity-50">{sending ? 'Sending…' : 'Send message'}</button>
     {#if status}<p role={error ? 'alert' : 'status'} class="text-sm text-slate-200">{status}</p>{/if}

@@ -58,6 +58,7 @@
     </div>
   </div>
 
+  <p class="sr-only" role="status">{filteredQuotes.length} {filteredQuotes.length === 1 ? 'quote' : 'quotes'} found.</p>
   {#if filteredQuotes.length === 0}
     <div class="rounded-2xl border border-dashed border-white/10 p-12 text-center">
       <p class="text-sm text-slate-400">No quotes found matching your search.</p>

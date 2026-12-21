@@ -149,7 +149,7 @@
     } else {
       window.location.hash = '';
     }
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: 'auto' });
   }
 </script>
 
@@ -166,6 +166,7 @@
 </svelte:head>
 
 <div class="min-h-screen overflow-hidden bg-[#0a1115] text-slate-200 selection:bg-lime-300 selection:text-[#0a1115]">
+  <a href="#main-content" onclick={(event) => { event.preventDefault(); document.getElementById('main-content')?.focus(); }} class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-[#0a1115] focus:p-4 focus:text-white">Skip to main content</a>
   <header class="relative isolate border-b border-white/10">
     <div aria-hidden="true" class="pointer-events-none absolute -top-40 right-[-8rem] -z-10 h-[34rem] w-[34rem] rounded-full bg-cyan-400/10 blur-[110px]"></div>
     <div class="mx-auto max-w-6xl px-5 sm:px-8">
@@ -209,7 +210,7 @@
               I’ve spent over eight years helping people solve tech problems, untangle systems, and automate the boring stuff. I’m happiest working alongside a good team.
             </p>
             <div class="mt-8 flex flex-wrap items-center gap-4">
-              <a href="/#contact" class="group inline-flex items-center gap-2 rounded-full bg-lime-300 px-5 py-3 text-sm font-semibold text-[#0a1115] transition hover:bg-lime-200">
+              <a href="#contact" class="group inline-flex items-center gap-2 rounded-full bg-lime-300 px-5 py-3 text-sm font-semibold text-[#0a1115] transition hover:bg-lime-200">
                 Let’s chat
                 <svg class="size-4 transition-transform group-hover:translate-x-1" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.167 10h11.666M10 4.167 15.833 10 10 15.833" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></svg>
               </a>
@@ -222,7 +223,7 @@
               </button>
               <span class="text-sm text-slate-500">Lander, Wyoming <span class="text-slate-700">/</span> MST</span>
             </div>
-            <a class="mt-4 inline-block text-sm text-slate-400 underline decoration-slate-700 underline-offset-4 transition hover:text-white hover:decoration-lime-300" href="mailto:{email}">{email}</a>
+            <a class="mt-4 inline-block text-sm text-slate-400 underline decoration-slate-700 underline-offset-4 transition hover:text-white hover:decoration-lime-300" href="#contact">Contact me</a>
           </div>
 
           <div class="relative mx-auto w-full max-w-md lg:ml-auto">
@@ -234,7 +235,7 @@
     </div>
   </header>
 
-  <main class="mx-auto max-w-6xl px-5 pb-20 sm:px-8 sm:pb-28">
+  <main id="main-content" tabindex="-1" class="mx-auto max-w-6xl px-5 pb-20 sm:px-8 sm:pb-28">
     {#if currentRoute === 'home'}
       <!-- Latest Articles Section on Homepage -->
       {#if posts.length > 0}
@@ -275,7 +276,7 @@
                         e.preventDefault();
                         navigateTo('post', post.slug);
                       }}
-                      class="focus:outline-none"
+                      class="rounded-sm"
                     >
                       {post.title}
                     </a>
@@ -409,7 +410,7 @@
       <p class="text-slate-500">Good systems should give people more room to do great work.</p>
       <div class="flex items-center gap-6">
         <a class="text-slate-400 hover:text-white" href="#blog" onclick={(e) => { e.preventDefault(); navigateTo('blog'); }}>Blog</a>
-        <a class="group inline-flex items-center gap-2 font-medium text-lime-300 transition hover:text-lime-200" href="/#contact">Say hello <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">↗</span></a>
+        <a class="group inline-flex items-center gap-2 font-medium text-lime-300 transition hover:text-lime-200" href="#contact">Say hello <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">↗</span></a>
       </div>
     </div>
   </footer>

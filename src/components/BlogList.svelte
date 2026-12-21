@@ -52,6 +52,7 @@
         {#each allTags as tag}
           <button
             type="button"
+            aria-pressed={selectedTag === tag}
             class={`rounded-full px-3.5 py-1.5 font-mono text-xs uppercase tracking-wider transition ${
               selectedTag === tag
                 ? 'bg-lime-300 font-semibold text-[#0a1115]'
@@ -67,7 +68,8 @@
       <!-- Search input -->
       <div class="relative w-full sm:w-64">
         <input
-          type="text"
+          type="search"
+          aria-label="Search articles"
           placeholder="Search articles..."
           bind:value={searchQuery}
           class="w-full rounded-full border border-white/10 bg-[#10191e] px-4 py-2 pl-9 text-xs text-white placeholder-slate-500 transition focus:border-lime-300 focus:outline-none"
@@ -80,6 +82,7 @@
   </div>
 
   <!-- Posts list -->
+  <p class="sr-only" role="status">{filteredPosts.length} {filteredPosts.length === 1 ? 'article' : 'articles'} found.</p>
   {#if filteredPosts.length === 0}
     <div class="rounded-2xl border border-dashed border-white/10 p-12 text-center">
       <p class="text-sm text-slate-400">No posts found matching your criteria.</p>
@@ -114,7 +117,7 @@
                 if (onSelectPost) onSelectPost(post.slug);
                 window.location.hash = `blog/${post.slug}`;
               }}
-              class="focus:outline-none"
+              class="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-lime-300"
             >
               <span class="absolute inset-0" aria-hidden="true"></span>
               {post.title}
