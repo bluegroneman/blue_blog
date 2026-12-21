@@ -231,7 +231,7 @@
   }
 
   :global(.prose-content .poem figcaption) {
-    color: #f5a89a;
+    color: #67e8f9;
     font-size: 0.85rem;
     line-height: 1.6;
   }
@@ -240,7 +240,7 @@
     margin: 1.5rem 0 0;
     border: 0;
     padding: 0;
-    color: #fff2a5;
+    color: #94a3b8;
     font-style: normal;
   }
 

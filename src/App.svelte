@@ -20,7 +20,7 @@
     {
       kind: 'work', when: '2025 – now',
       title: 'Tech & Systems Coordinator', org: 'Wyoming Outdoor Council', place: 'Lander, Wyoming',
-      bullets: ['Providing IT support and services to staff']
+      bullets: ['Providing IT support and services to staff', 'Building Cybersecurity workshops and trainings', 'Establishing healthy cybersecurity framework based on ISO and CIS']
     },
     {
       kind: 'education', when: '2023 – 2025',
@@ -203,7 +203,7 @@
               Automation · Data · Systems
             </p>
             <h1 class="max-w-3xl font-heading text-5xl font-semibold leading-[1.04] tracking-[-0.055em] text-white sm:text-6xl lg:text-7xl">
-              Hi, I’m Blue. I make tech work <span class="text-lime-300">better.</span>
+              Hi, I’m Blue. A <span class="text-lime-300">human</span> focused tech expert.
             </h1>
             <p class="mt-7 max-w-2xl text-base leading-7 text-slate-400 sm:text-lg sm:leading-8">
               I’ve spent over eight years helping people solve tech problems, untangle systems, and automate the boring stuff. I’m happiest working alongside a good team.
