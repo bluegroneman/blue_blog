@@ -2,7 +2,7 @@
   const quotes = [
     {
       title: 'Roots',
-      text: '“Human beings have roots by virtue of their real, active, and natural participation in the life of a community which preserves in living shape particular treasures of the past and particular expectations for the future.”',
+      text: 'Human beings have roots by virtue of their real, active, and natural participation in the life of a community which preserves in living shape particular treasures of the past and particular expectations for the future.',
       author: 'Simone Weil'
     },
     {
@@ -17,23 +17,83 @@
     },
     {
       title: 'Self Knowledge',
-      text: '“It is not enough to know that two and two makes four, but we’ve got to know somehow that it’s right to be honest and just with our brothers. It’s not enough to know all about our philosophical and mathematical disciplines, but we’ve got to know the simple disciplines of being honest and loving and just with all humanity. If we don’t learn it, we will destroy ourselves by the misuse of our own powers.”',
+      text: 'It is not enough to know that two and two makes four, but we’ve got to know somehow that it’s right to be honest and just with our brothers. It’s not enough to know all about our philosophical and mathematical disciplines, but we’ve got to know the simple disciplines of being honest and loving and just with all humanity. If we don’t learn it, we will destroy ourselves by the misuse of our own powers.',
       author: 'Martin Luther King Jr.'
     },
     {
       title: 'Biking Bliss',
-      text: '“When the spirits are low, when the day appears dark, when work becomes monotonous, when hopes seem hardly worth having, just mount a bicycle and go for a good spin down the road, without thought of anything but the ride you are taking.”',
+      text: 'When the spirits are low, when the day appears dark, when work becomes monotonous, when hopes seem hardly worth having, just mount a bicycle and go for a good spin down the road, without thought of anything but the ride you are taking.',
       author: 'Arthur Conan Doyle'
     },
     {
       title: 'Loving Character',
-      text: '“Only people who are capable of loving strongly can also suffer great sorrow, but this same necessity of loving serves to counteract their grief and heals them.”',
+      text: 'Only people who are capable of loving strongly can also suffer great sorrow, but this same necessity of loving serves to counteract their grief and heals them.',
       author: 'Virginia Woolf'
     },
     {
       title: 'River run',
       text: 'When you do things from your soul, the rubber itself moves through you. Freshness and a deep joy are signs is the current.',
       author: 'Rumi'
+    },
+    {
+      title: 'On Responsibility',
+      text: 'Each generation doubtless feels called upon to reform the world. Mine knows that it will not reform it, but its task is perhaps even greater. It consists in preventing the world from destroying itself.',
+      author: 'Albert Camus'
+    },
+    {
+      title: 'On Artists',
+      text: 'I have come to believe that a great teacher is a great artist and that there are as few as there are any other great artists. It might even be the greatest of the arts since the medium is the human mind and spirit',
+      author: 'John Steinbeck'
+    },
+    {
+      title: 'Becoming what we are',
+      text: 'To be what we are, and to become what we are capable of becoming, is the only end of life',
+      author: 'Robert Louise Stevenson'
+    },
+    {
+      title: 'Natural assurance',
+      text: 'Those who contemplate the beauty of the earth find reserves of strength that will endure as long as life lasts. There is something infinitely healing in the repeated refrains of nature–the assurance that dawn comes after night, and spring after winter.',
+      author: 'Rachel Carson'
+    },
+    {
+      title: 'On Success',
+      text: 'For success, like happiness, cannot be pursued; it must ensue, and it only does so as the unintended side-effect of one’s personal dedication to a cause greater than oneself or as the by-product of one\'s surrender to a person other than oneself. Happiness must happen, and the same holds for success: you have to let it happen by not caring about it.',
+      author: 'Viktor Frankl'
+    },
+    {
+      title: 'On Gravity and Grace',
+      text: 'All the natural movements of the soul are controlled by laws analogous to those of physical gravity. Grace is the only exception. Grace fills empty spaces, but it can only enter where there is a void to receive it, and it is Grace itself which makes this void. The imagination is continually at work filling up all the fissures through which grace might pass.',
+      author: 'Simone Weil'
+    },
+    {
+      title: 'Glimmers of meaning',
+      text: 'Some moments in a life, and they needn’t be very long or seem very important, can make up for so much in that life; can redeem, justify, that pain, that bewilderment, with which one lives, and invest one with the courage not only to endure it, but to profit from it; some moments teach one the price of the human connection: if one can live with one’s own pain, then one respects the pain of others, and so, briefly, but transcendentally, we can release each other from pain.',
+      author: 'James Baldwin'
+    },
+    {
+      title: 'Allow for growth',
+      text: 'I stopped trying to create who I was… then I stopped trying to discover who I was… and now I allow who I am',
+      author: 'Anonymous'
+    },
+    {
+      title: 'Student of the Game',
+      text: 'Be a Student of the Game. Like most cliches of sport, this is profound. You can be shaped, or you can be broken. There is not much in between. Try to learn. Be coachable. Try to learn from everybody, especially those who fail. This is hard. How promising you are as a Student of the Game is a function of what you can pay attention to without running away. Nets and fences can be mirrors. And between the nets and fences, opponents are also mirrors. This is why the whole thing is scary. This is why all opponents are scary and weaker opponents are especially scary.',
+      author: 'David Foster Wallace (Infinite Jest)'
+    },
+    {
+      title: 'Sunshine shadows',
+      text: 'Most of the shadows of this life are caused by standing in one’s own sunshine.',
+      author: 'Ralph Waldo Emerson'
+    },
+    {
+      title: 'Freedom to',
+      text: 'To know how to free oneself is nothing; the arduous thing is to know what to do with one’s freedom.',
+      author: 'Andre Gide'
+    },
+    {
+      title: 'Purpose',
+      text: 'What I really need is to get clear about what I must do, not what I must know, except insofar as knowledge must precede every act. What matters is to find a purpose, to see what it really is that God wills that I shall do; the crucial thing is to find a truth which is truth for me, to find the ideas for which I am willing to live and die',
+      author: 'Søren Kierkegaard'
     }
   ];
 
